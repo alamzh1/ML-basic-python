@@ -5,3 +5,11 @@ comb_reports/
 creds.json
 student_debt_report.txt
 .DS_Store
+*.zip
+filtered_sales.csv
+auto_renewal_sub.txt
+weekdays.txt
+platform_city_results.txt
+output.txt
+output2.txt
+output3.txt
